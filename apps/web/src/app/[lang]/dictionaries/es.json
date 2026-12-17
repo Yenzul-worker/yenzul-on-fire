@@ -1,0 +1,11 @@
+{
+  "home": {
+    "title": "Hola, soy Yenzul",
+    "subtitle": "Corredora de montaña e ingeniera de software. Cusco."
+  },
+  "nav": {
+    "story": "Mi historia",
+    "routes": "Rutas",
+    "calculator": "Calculadora"
+  }
+}
