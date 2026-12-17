@@ -1,0 +1,11 @@
+{
+  "home": {
+    "title": "Hi, I'm Yenzul",
+    "subtitle": "Mountain runner and software engineer. Cusco."
+  },
+  "nav": {
+    "story": "My story",
+    "routes": "Routes",
+    "calculator": "Fuel"
+  }
+}
