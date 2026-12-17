@@ -35,6 +35,7 @@ Every important decision is documented as an ADR in [`docs/adr`](docs/adr):
 - [0001 — Monorepo with `apps/`](docs/adr/0001-monorepo.md)
 - [0002 — Frontend hosting on Vercel](docs/adr/0002-hosting-frontend.md)
 - [0003 — Bilingual site with the language in the URL](docs/adr/0003-web-bilingue.md)
+- [0004 — English words in URLs](docs/adr/0004-urls-en-ingles.md)
 
 ## Getting started
 

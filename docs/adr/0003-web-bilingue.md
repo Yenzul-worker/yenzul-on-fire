@@ -1,7 +1,7 @@
 # 0003. Web bilingüe con el idioma en la URL
 
 - Fecha: 2026-12-17
-- Estado: Aceptado
+- Estado: Aceptado. El punto de URLs fue reemplazado por el ADR 0004.
 
 ## Contexto
 
