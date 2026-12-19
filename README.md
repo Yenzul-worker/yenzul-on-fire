@@ -36,6 +36,7 @@ Every important decision is documented as an ADR in [`docs/adr`](docs/adr):
 - [0002 — Frontend hosting on Vercel](docs/adr/0002-hosting-frontend.md)
 - [0003 — Bilingual site with the language in the URL](docs/adr/0003-web-bilingue.md)
 - [0004 — English words in URLs](docs/adr/0004-urls-en-ingles.md)
+- [0005 — Long content in MDX](docs/adr/0005-contenido-largo-en-mdx.md)
 
 ## Getting started
 
