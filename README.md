@@ -37,6 +37,7 @@ Every important decision is documented as an ADR in [`docs/adr`](docs/adr):
 - [0003 — Bilingual site with the language in the URL](docs/adr/0003-web-bilingue.md)
 - [0004 — English words in URLs](docs/adr/0004-urls-en-ingles.md)
 - [0005 — Long content in MDX](docs/adr/0005-contenido-largo-en-mdx.md)
+- [0006 — Design tokens and contrast rules](docs/adr/0006-design-tokens.md)
 
 ## Getting started
 

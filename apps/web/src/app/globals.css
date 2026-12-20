@@ -1,26 +1,22 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Yenzul On Fire · brand palette (see brand manual) */
+@theme {
+  --color-wine: #a3243b;       /* Vino claro: logo, accents */
+  --color-wine-dark: #5e1220;  /* Vino oscuro: dark backgrounds, name */
+  --color-ember: #c8442b;      /* Brasa: large titles only */
+  --color-ochre: #d9963b;      /* Ocre andino: only on dark backgrounds */
+  --color-coffee: #4a2e21;     /* Café tostado: body text */
+  --color-wool: #f3e9dc;       /* Lana: page background */
+  --color-sand: #e3c3a0;       /* Arena: logo on wine */
+  --color-puna: #56653b;       /* Verde puna: "Corre conmigo" */
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: var(--font-montserrat);
+  --font-display: var(--font-bebas);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply bg-wool text-coffee font-sans;
 }
