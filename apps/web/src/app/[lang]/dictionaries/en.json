@@ -4,8 +4,12 @@
     "subtitle": "Mountain runner and software engineer. Cusco."
   },
   "nav": {
+    "label": "Main Navigation",
     "story": "My story",
     "routes": "Routes",
     "fuel": "Fuel"
+  },
+  "language": {
+    "switch": "Leer en Español"
   }
 }
