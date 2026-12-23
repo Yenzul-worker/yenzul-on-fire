@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
-import { hasLocale, locales } from "./dictionaries";
+import { getDictionary, hasLocale, locales } from "./dictionaries";
+import { Header } from "@/components/Header";
 import { Bebas_Neue, Montserrat } from "next/font/google";
 import "../globals.css";
 
@@ -23,11 +24,18 @@ export default async function RootLayout({
   params,
 }: LayoutProps<"/[lang]">) {
   const { lang } = await params;
+
   if (!hasLocale(lang)) notFound();
 
+  const dict = await getDictionary(lang);
+
   return (
+    
     <html lang={lang} className={`${bebas.variable} ${montserrat.variable}`}>
-      <body>{children}</body>
+      <body>
+        <Header lang={lang} dict={dict} />
+        {children}
+      </body>
     </html>
   );
 }

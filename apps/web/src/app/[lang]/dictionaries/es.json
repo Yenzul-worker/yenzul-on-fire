@@ -4,8 +4,12 @@
     "subtitle": "Corredora de montaña e ingeniera de software. Cusco."
   },
   "nav": {
+    "label": "Navegación principal",
     "story": "Mi historia",
     "routes": "Rutas",
     "fuel": "Combustible"
+  },
+  "language": {
+    "switch": "Read in English"
   }
 }
